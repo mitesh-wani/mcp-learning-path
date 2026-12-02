@@ -17,16 +17,7 @@ This project is a Streamlit-based web application that generates personalized le
 - Google ai Studio API Key
 - Pipedream URLs for integrations (YouTube and either Drive or Notion)
 
-## Installation
 
-1. Clone the repository:
-
-2. Create and activate a virtual environment:
-
-3. Install the required packages:
-```bash
-pip install -r requirements.txt
-```
 
 ## Configuration
 
