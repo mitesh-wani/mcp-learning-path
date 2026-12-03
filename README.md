@@ -55,7 +55,7 @@ streamlit run app.py
 
 The application will be available at `http://localhost:8501` by default.
 
-## deploy URL:https://flexible-learning-path.streamlit.app/
+## deploy URL:https://learning-path-generator-in-yt-drive.streamlit.app/
 
 ## Usage
 
